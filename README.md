@@ -1,6 +1,6 @@
 # Kalkulator Sederhana
 
-Proyek latihan praktikum Git (kelompok Informatika).
+Proyek latihan praktikum Git oleh tim Informatika.
 
 Dibuat oleh: Yus Aidil
 
