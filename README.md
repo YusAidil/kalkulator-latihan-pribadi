@@ -13,3 +13,4 @@ python kalkulator.py
 ## Fitur
 
 - Penjumlahan, pengurangan, perkalian, dan pembagian
+- Perpangkatan
