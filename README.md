@@ -14,3 +14,6 @@ python kalkulator.py
 
 - Penjumlahan, pengurangan, perkalian, dan pembagian
 - Perpangkatan
+- Modulus (sisa bagi)
+- Akar kuadrat
+- Nilai maksimum dari dua angka
